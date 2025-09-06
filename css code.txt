@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Basics</title>
+  <style>
+    .color {
+      color: red;
+    }
+
+    .background {
+      background-color: yellow;
+    }
+
+    .border {
+      border: 1px solid black;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Properties</h1>
+
+  <p class="color">This text is red.</p>
+  <p class="background">This has a yellow background.</p>
+  <p class="border">This has a border.</p>
+
+</body>
+</html>
